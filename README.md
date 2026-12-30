@@ -6,6 +6,8 @@ A Python reimplementation of *Pattern*, the nonogram game from
 You get a grid and, beside each row and above each column, the lengths of its
 runs of black squares, in order. Work out the colour of every square.
 
+![A partly solved 15x15 puzzle](screenshot.png)
+
 The whole game is a single file, `pattern.py`. It needs only Python 3 and
 tkinter, with nothing to compile.
 
@@ -99,5 +101,4 @@ Differences:
 
 ## Licence
 
-MIT, like the original from which this is derived. The full copyright notice is
-at the top of [`pattern.py`](pattern.py).
+MIT, like the original from which this is derived. See [LICENSE](LICENSE).
