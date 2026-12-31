@@ -58,8 +58,8 @@ from struct import unpack
 
 EMPTY, FULL, UNKNOWN = 0, 1, 2          # white, black, undecided (grey)
 
-DEFAULT_SIZE = (15, 15)
-PRESETS = [(10, 10), (15, 15), (20, 20), (25, 25), (30, 30)]
+DEFAULT_SIZE = (25, 20)
+PRESETS = [(10, 10), (15, 15), (20, 20), (25, 20), (25, 25), (30, 30)]
 
 
 class PuzzleError(ValueError):
